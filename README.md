@@ -8,7 +8,7 @@
 2. Запустите `docker compose up --build -d`.
 3. Откройте [тест](http://localhost:3088/study/) или [демонстрацию итогов](http://localhost:3088/study/results/?demo=1).
 
-Compose привязывает приложение к localhost. Для работы через HTTPS настройте свой прокси и укажите внешний адрес без пути в `PUBLIC_ORIGIN`. PostgreSQL доступен контейнерам Compose через имя `db`.
+Compose привязывает приложение к localhost. Для работы через HTTPS направьте `/study` и `/study/*` на порт 3088 и укажите внешний адрес без пути в `PUBLIC_ORIGIN`. Для проверки теста на том же компьютере можно дополнительно указать `LOCAL_ORIGIN=http://localhost:3088`. Демонстрацию с исследовательскими ключами держите на локальном адресе. PostgreSQL доступен контейнерам Compose через имя `db`.
 
 Ответы сохраняются в таблице `attempts`, очередь групп — в `allocation`. База хранится в томе `study-db`. Для интерактивного просмотра базы используйте `docker compose exec db psql -U qcn -d qcn_study`.
 

@@ -4,6 +4,8 @@ import { initializeDatabase, demoStudyImage, demoStudyResults, handleStudyReques
 
 const port = Number(process.env.PORT ?? 3088);
 const origin = new URL(process.env.PUBLIC_ORIGIN ?? `http://localhost:${port}`).origin;
+const allowedOrigins = new Set([origin]);
+if (process.env.LOCAL_ORIGIN) allowedOrigins.add(new URL(process.env.LOCAL_ORIGIN).origin);
 const publicFiles = new Map([
   ['/study/', ['study.html', 'text/html']],
   ['/study/results/', ['study.html', 'text/html']],
@@ -11,7 +13,7 @@ const publicFiles = new Map([
   ['/study/quality.js', ['quality.js', 'text/javascript']],
   ['/study/statistics.js', ['statistics.js', 'text/javascript']],
   ['/study/style.css', ['study.css', 'text/css']],
-  ['/style.css', ['base.css', 'text/css']],
+  ['/study/base.css', ['base.css', 'text/css']],
 ]);
 const assets = new Map(await Promise.all([...publicFiles].map(async ([route, [file, type]]) =>
   [route, [await readFile(new URL('./public/' + file, import.meta.url)), type + '; charset=utf-8']]
@@ -68,7 +70,7 @@ createServer(async (req, res) => {
     if (route === '/health') return send(res, 200, {ready: true});
   }
   if (req.method !== 'POST' || !actions.has(route)) return fail(404, 'Страница не найдена.');
-  if (req.headers.origin !== origin || req.headers['content-type'] !== 'application/json') {
+  if (!allowedOrigins.has(req.headers.origin) || req.headers['content-type'] !== 'application/json') {
     return fail(403, 'Открой тест по адресу ' + origin);
   }
   let input;

@@ -5,6 +5,7 @@ services:
     environment:
       PORT: "3088"
       PUBLIC_ORIGIN: "${PUBLIC_ORIGIN:-http://localhost:3088}"
+      LOCAL_ORIGIN: "${LOCAL_ORIGIN:-}"
       PGHOST: db
       PGPORT: "5432"
       PGDATABASE: qcn_study
