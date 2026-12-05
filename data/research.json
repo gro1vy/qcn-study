@@ -1,0 +1,1178 @@
+[
+  {
+    "id": "item-01",
+    "image": "item-01.png",
+    "question": "Сколько квадратов на картинке?",
+    "options": [
+      5,
+      7,
+      6,
+      8,
+      2,
+      4,
+      3,
+      9,
+      1
+    ],
+    "block": "high",
+    "condition": "1-shape",
+    "keys": {
+      "literal": 5,
+      "pragmatic": 2,
+      "mainMatch": 2,
+      "contourMatch": 3
+    },
+    "parameters": {
+      "id": "protocol-1-shape-2-0-3",
+      "condition": "1-shape",
+      "main": 2,
+      "extra": 0,
+      "contours": 3,
+      "conflict": false,
+      "literal": 5,
+      "mainShape": 2,
+      "mainExact": 2,
+      "contoursExact": 3,
+      "question": "shape",
+      "replica": 1,
+      "sceneSeed": 3910083785,
+      "targetShape": "square",
+      "targetColor": "#b51a00",
+      "noiseBrightness": 0,
+      "pairId": null,
+      "contrast": "low",
+      "colorContrast": "high",
+      "figureColors": [
+        "#246026"
+      ],
+      "contourColors": [
+        "#246026"
+      ],
+      "mainFigures": [
+        {
+          "shape": "square",
+          "color": "#246026",
+          "count": 2
+        }
+      ],
+      "contourFigures": [
+        {
+          "shape": "square",
+          "color": "#246026",
+          "count": 3
+        }
+      ],
+      "mainCount": 2,
+      "contourCount": 3
+    },
+    "sha256": "83db65046a7f33f4b55ebef0f09e77959a5d8c0917358b7a51974528be57474d",
+    "contrast": "high"
+  },
+  {
+    "id": "item-02",
+    "image": "item-02.png",
+    "question": "Сколько фигур фиолетового цвета на картинке?",
+    "options": [
+      7,
+      1,
+      2,
+      6,
+      9,
+      8,
+      4,
+      3,
+      5
+    ],
+    "block": "high",
+    "condition": "1-color",
+    "keys": {
+      "literal": 7,
+      "pragmatic": 3,
+      "mainMatch": 3,
+      "contourMatch": 4
+    },
+    "parameters": {
+      "id": "protocol-1-color-3-1-4",
+      "condition": "1-color",
+      "main": 3,
+      "extra": 1,
+      "contours": 4,
+      "conflict": false,
+      "literal": 7,
+      "mainShape": 3,
+      "mainExact": 3,
+      "contoursExact": 4,
+      "question": "color-only",
+      "replica": 1,
+      "sceneSeed": 1599823664,
+      "targetShape": "square",
+      "targetColor": "#267329",
+      "noiseBrightness": 0,
+      "pairId": null,
+      "contrast": "low",
+      "colorContrast": "high",
+      "figureColors": [
+        "#8433c7",
+        "#246026"
+      ],
+      "contourColors": [
+        "#8433c7"
+      ],
+      "mainFigures": [
+        {
+          "shape": "square",
+          "color": "#8433c7",
+          "count": 3
+        },
+        {
+          "shape": "star",
+          "color": "#246026",
+          "count": 1
+        }
+      ],
+      "contourFigures": [
+        {
+          "shape": "square",
+          "color": "#8433c7",
+          "count": 4
+        }
+      ],
+      "mainCount": 4,
+      "contourCount": 4
+    },
+    "sha256": "14cc862e2dd70725c09733ef1f565aeab8556a452bf973401c480f59dfaec1c9",
+    "contrast": "high"
+  },
+  {
+    "id": "item-03",
+    "image": "item-03.png",
+    "question": "Сколько квадратов на картинке?",
+    "options": [
+      3,
+      7,
+      2,
+      9,
+      5,
+      6,
+      1,
+      4,
+      8
+    ],
+    "block": "low",
+    "condition": "1-shape",
+    "keys": {
+      "literal": 5,
+      "pragmatic": 2,
+      "mainMatch": 2,
+      "contourMatch": 3
+    },
+    "parameters": {
+      "id": "protocol-1-shape-2-0-3",
+      "condition": "1-shape",
+      "main": 2,
+      "extra": 0,
+      "contours": 3,
+      "conflict": false,
+      "literal": 5,
+      "mainShape": 2,
+      "mainExact": 2,
+      "contoursExact": 3,
+      "question": "shape",
+      "replica": 1,
+      "sceneSeed": 3403890779,
+      "targetShape": "square",
+      "targetColor": "#7439a4",
+      "noiseBrightness": 0,
+      "pairId": null,
+      "contrast": "low",
+      "colorContrast": "low",
+      "figureColors": [
+        "#45c447"
+      ],
+      "contourColors": [
+        "#45c447"
+      ],
+      "mainFigures": [
+        {
+          "shape": "square",
+          "color": "#45c447",
+          "count": 2
+        }
+      ],
+      "contourFigures": [
+        {
+          "shape": "square",
+          "color": "#45c447",
+          "count": 3
+        }
+      ],
+      "mainCount": 2,
+      "contourCount": 3
+    },
+    "sha256": "4564eaa25925b9befdddcb5aaeedf3a1b264b8b7e2e1c43a21f0f6ceb25575eb",
+    "contrast": "low"
+  },
+  {
+    "id": "item-04",
+    "image": "item-04.png",
+    "question": "Сколько фигур фиолетового цвета на картинке?",
+    "options": [
+      1,
+      4,
+      8,
+      2,
+      5,
+      7,
+      3,
+      6,
+      9
+    ],
+    "block": "low",
+    "condition": "1-color",
+    "keys": {
+      "literal": 7,
+      "pragmatic": 3,
+      "mainMatch": 3,
+      "contourMatch": 4
+    },
+    "parameters": {
+      "id": "protocol-1-color-3-1-4",
+      "condition": "1-color",
+      "main": 3,
+      "extra": 1,
+      "contours": 4,
+      "conflict": false,
+      "literal": 7,
+      "mainShape": 3,
+      "mainExact": 3,
+      "contoursExact": 4,
+      "question": "color-only",
+      "replica": 1,
+      "sceneSeed": 1907649870,
+      "targetShape": "square",
+      "targetColor": "#2459cb",
+      "noiseBrightness": 0,
+      "pairId": null,
+      "contrast": "low",
+      "colorContrast": "low",
+      "figureColors": [
+        "#9a70bd",
+        "#45c447"
+      ],
+      "contourColors": [
+        "#9a70bd"
+      ],
+      "mainFigures": [
+        {
+          "shape": "square",
+          "color": "#9a70bd",
+          "count": 3
+        },
+        {
+          "shape": "star",
+          "color": "#45c447",
+          "count": 1
+        }
+      ],
+      "contourFigures": [
+        {
+          "shape": "square",
+          "color": "#9a70bd",
+          "count": 4
+        }
+      ],
+      "mainCount": 4,
+      "contourCount": 4
+    },
+    "sha256": "4eeb63d708a9585c65aa8bf24f8e9a5b3b226b271cd4087855450fed81256c36",
+    "contrast": "low"
+  },
+  {
+    "id": "item-05",
+    "image": "item-05.png",
+    "question": "Сколько кругов на картинке?",
+    "options": [
+      11,
+      9,
+      4,
+      10,
+      8,
+      7,
+      6,
+      5,
+      3
+    ],
+    "block": "high",
+    "condition": "2-shape",
+    "keys": {
+      "literal": 9,
+      "pragmatic": 4,
+      "mainMatch": 4,
+      "contourMatch": 5
+    },
+    "parameters": {
+      "id": "protocol-2-shape-4-2-5",
+      "condition": "2-shape",
+      "main": 4,
+      "extra": 2,
+      "contours": 5,
+      "conflict": false,
+      "literal": 9,
+      "mainShape": 4,
+      "mainExact": 4,
+      "contoursExact": 5,
+      "question": "shape",
+      "replica": 1,
+      "sceneSeed": 4279152195,
+      "targetShape": "circle",
+      "targetColor": "#267329",
+      "noiseBrightness": 0,
+      "pairId": null,
+      "contrast": "low",
+      "colorContrast": "high",
+      "figureColors": [
+        "#8433c7",
+        "#246026"
+      ],
+      "contourColors": [
+        "#2459cb"
+      ],
+      "mainFigures": [
+        {
+          "shape": "circle",
+          "color": "#8433c7",
+          "count": 4
+        },
+        {
+          "shape": "triangle",
+          "color": "#246026",
+          "count": 2
+        }
+      ],
+      "contourFigures": [
+        {
+          "shape": "circle",
+          "color": "#2459cb",
+          "count": 5
+        }
+      ],
+      "mainCount": 6,
+      "contourCount": 5
+    },
+    "sha256": "2496e38cb78083094b56a433fbb9e50037a1ca22f8c2c55d90e9e5ab9e5c49fa",
+    "contrast": "high"
+  },
+  {
+    "id": "item-06",
+    "image": "item-06.png",
+    "question": "Сколько квадратов на картинке?",
+    "options": [
+      2,
+      4,
+      9,
+      8,
+      5,
+      3,
+      7,
+      6,
+      1
+    ],
+    "block": "high",
+    "condition": "2-shape",
+    "keys": {
+      "literal": 7,
+      "pragmatic": 2,
+      "mainMatch": 2,
+      "contourMatch": 5
+    },
+    "parameters": {
+      "id": "protocol-2-shape-2-3-5",
+      "condition": "2-shape",
+      "main": 2,
+      "extra": 3,
+      "contours": 5,
+      "conflict": false,
+      "literal": 7,
+      "mainShape": 2,
+      "mainExact": 2,
+      "contoursExact": 5,
+      "question": "shape",
+      "replica": 1,
+      "sceneSeed": 2683107394,
+      "targetShape": "square",
+      "targetColor": "#d2ab08",
+      "noiseBrightness": 0,
+      "pairId": null,
+      "contrast": "low",
+      "colorContrast": "high",
+      "figureColors": [
+        "#2459cb",
+        "#8433c7"
+      ],
+      "contourColors": [
+        "#246026"
+      ],
+      "mainFigures": [
+        {
+          "shape": "square",
+          "color": "#2459cb",
+          "count": 2
+        },
+        {
+          "shape": "star",
+          "color": "#8433c7",
+          "count": 3
+        }
+      ],
+      "contourFigures": [
+        {
+          "shape": "square",
+          "color": "#246026",
+          "count": 5
+        }
+      ],
+      "mainCount": 5,
+      "contourCount": 5
+    },
+    "sha256": "8171c4bc706239b960855a41cb95b1b257c0239e39d463973253ba89b186dd40",
+    "contrast": "high"
+  },
+  {
+    "id": "item-07",
+    "image": "item-07.png",
+    "question": "Сколько кругов на картинке?",
+    "options": [
+      6,
+      7,
+      3,
+      11,
+      5,
+      4,
+      9,
+      10,
+      8
+    ],
+    "block": "low",
+    "condition": "2-shape",
+    "keys": {
+      "literal": 9,
+      "pragmatic": 4,
+      "mainMatch": 4,
+      "contourMatch": 5
+    },
+    "parameters": {
+      "id": "protocol-2-shape-4-2-5",
+      "condition": "2-shape",
+      "main": 4,
+      "extra": 2,
+      "contours": 5,
+      "conflict": false,
+      "literal": 9,
+      "mainShape": 4,
+      "mainExact": 4,
+      "contoursExact": 5,
+      "question": "shape",
+      "replica": 1,
+      "sceneSeed": 2435675981,
+      "targetShape": "circle",
+      "targetColor": "#7439a4",
+      "noiseBrightness": 0,
+      "pairId": null,
+      "contrast": "low",
+      "colorContrast": "low",
+      "figureColors": [
+        "#9a70bd",
+        "#45c447"
+      ],
+      "contourColors": [
+        "#6285d0"
+      ],
+      "mainFigures": [
+        {
+          "shape": "circle",
+          "color": "#9a70bd",
+          "count": 4
+        },
+        {
+          "shape": "triangle",
+          "color": "#45c447",
+          "count": 2
+        }
+      ],
+      "contourFigures": [
+        {
+          "shape": "circle",
+          "color": "#6285d0",
+          "count": 5
+        }
+      ],
+      "mainCount": 6,
+      "contourCount": 5
+    },
+    "sha256": "7db4dc6bf5fae23af63853d137f9fa3402b480b6e6adb3d10e0e5714b2e31643",
+    "contrast": "low"
+  },
+  {
+    "id": "item-08",
+    "image": "item-08.png",
+    "question": "Сколько квадратов на картинке?",
+    "options": [
+      3,
+      7,
+      8,
+      4,
+      2,
+      6,
+      5,
+      1,
+      9
+    ],
+    "block": "low",
+    "condition": "2-shape",
+    "keys": {
+      "literal": 7,
+      "pragmatic": 2,
+      "mainMatch": 2,
+      "contourMatch": 5
+    },
+    "parameters": {
+      "id": "protocol-2-shape-2-3-5",
+      "condition": "2-shape",
+      "main": 2,
+      "extra": 3,
+      "contours": 5,
+      "conflict": false,
+      "literal": 7,
+      "mainShape": 2,
+      "mainExact": 2,
+      "contoursExact": 5,
+      "question": "shape",
+      "replica": 1,
+      "sceneSeed": 3138834603,
+      "targetShape": "square",
+      "targetColor": "#d2ab08",
+      "noiseBrightness": 0,
+      "pairId": null,
+      "contrast": "low",
+      "colorContrast": "low",
+      "figureColors": [
+        "#6285d0",
+        "#9a70bd"
+      ],
+      "contourColors": [
+        "#45c447"
+      ],
+      "mainFigures": [
+        {
+          "shape": "square",
+          "color": "#6285d0",
+          "count": 2
+        },
+        {
+          "shape": "star",
+          "color": "#9a70bd",
+          "count": 3
+        }
+      ],
+      "contourFigures": [
+        {
+          "shape": "square",
+          "color": "#45c447",
+          "count": 5
+        }
+      ],
+      "mainCount": 5,
+      "contourCount": 5
+    },
+    "sha256": "1b04a4a66cf68c6a6b7cf9fa49136e477addf09c0d82cd8110697399c151417f",
+    "contrast": "low"
+  },
+  {
+    "id": "item-09",
+    "image": "item-09.png",
+    "question": "Сколько синих квадратов на картинке?",
+    "options": [
+      5,
+      8,
+      1,
+      0,
+      6,
+      3,
+      2,
+      4,
+      7
+    ],
+    "block": "conflict",
+    "condition": "3-color",
+    "keys": {
+      "literal": 3,
+      "pragmatic": 2,
+      "mainMatch": 0,
+      "contourMatch": 3
+    },
+    "parameters": {
+      "id": "protocol-3-color-2-0-3",
+      "condition": "3-color",
+      "main": 2,
+      "extra": 0,
+      "contours": 3,
+      "conflict": true,
+      "literal": 3,
+      "mainShape": 2,
+      "mainExact": 0,
+      "contoursExact": 3,
+      "question": "shape-color",
+      "replica": 1,
+      "sceneSeed": 3133220963,
+      "targetShape": "circle",
+      "targetColor": "#2459cb",
+      "noiseBrightness": 0,
+      "pairId": null,
+      "contrast": "low",
+      "colorContrast": "low",
+      "figureColors": [
+        "#6285d0"
+      ],
+      "contourColors": [
+        "#6285d0"
+      ],
+      "mainFigures": [
+        {
+          "shape": "circle",
+          "color": "#6285d0",
+          "count": 2
+        }
+      ],
+      "contourFigures": [
+        {
+          "shape": "square",
+          "color": "#6285d0",
+          "count": 3
+        }
+      ],
+      "mainCount": 2,
+      "contourCount": 3
+    },
+    "sha256": "dff0b368219ddebf72e5b632305b2209cd8311fd5f1a9d27d684351ba45eb2ba",
+    "contrast": "low"
+  },
+  {
+    "id": "item-10",
+    "image": "item-10.png",
+    "question": "Сколько синих звёзд на картинке?",
+    "options": [
+      7,
+      6,
+      8,
+      2,
+      0,
+      1,
+      5,
+      3,
+      4
+    ],
+    "block": "conflict",
+    "condition": "3-color",
+    "keys": {
+      "literal": 4,
+      "pragmatic": 3,
+      "mainMatch": 0,
+      "contourMatch": 4
+    },
+    "parameters": {
+      "id": "protocol-3-color-3-1-4",
+      "condition": "3-color",
+      "main": 3,
+      "extra": 1,
+      "contours": 4,
+      "conflict": true,
+      "literal": 4,
+      "mainShape": 3,
+      "mainExact": 0,
+      "contoursExact": 4,
+      "question": "shape-color",
+      "replica": 1,
+      "sceneSeed": 4245202235,
+      "targetShape": "triangle",
+      "targetColor": "#2459cb",
+      "noiseBrightness": 0,
+      "pairId": null,
+      "contrast": "low",
+      "colorContrast": "low",
+      "figureColors": [
+        "#6285d0",
+        "#9a70bd"
+      ],
+      "contourColors": [
+        "#6285d0"
+      ],
+      "mainFigures": [
+        {
+          "shape": "triangle",
+          "color": "#6285d0",
+          "count": 3
+        },
+        {
+          "shape": "circle",
+          "color": "#9a70bd",
+          "count": 1
+        }
+      ],
+      "contourFigures": [
+        {
+          "shape": "star",
+          "color": "#6285d0",
+          "count": 4
+        }
+      ],
+      "mainCount": 4,
+      "contourCount": 4
+    },
+    "sha256": "5ff68525fa72cfc3427e7330f38f9707b340d53ac654c6f3308a9fae1b28021a",
+    "contrast": "low"
+  },
+  {
+    "id": "item-11",
+    "image": "item-11.png",
+    "question": "Сколько зелёных звёзд на картинке?",
+    "options": [
+      4,
+      1,
+      3,
+      7,
+      2,
+      5,
+      8,
+      6,
+      0
+    ],
+    "block": "conflict",
+    "condition": "3-color",
+    "keys": {
+      "literal": 5,
+      "pragmatic": 4,
+      "mainMatch": 0,
+      "contourMatch": 5
+    },
+    "parameters": {
+      "id": "protocol-3-color-4-2-5",
+      "condition": "3-color",
+      "main": 4,
+      "extra": 2,
+      "contours": 5,
+      "conflict": true,
+      "literal": 5,
+      "mainShape": 4,
+      "mainExact": 0,
+      "contoursExact": 5,
+      "question": "shape-color",
+      "replica": 1,
+      "sceneSeed": 1013809723,
+      "targetShape": "circle",
+      "targetColor": "#7439a4",
+      "noiseBrightness": 0,
+      "pairId": null,
+      "contrast": "low",
+      "colorContrast": "low",
+      "figureColors": [
+        "#45c447",
+        "#6285d0"
+      ],
+      "contourColors": [
+        "#45c447"
+      ],
+      "mainFigures": [
+        {
+          "shape": "circle",
+          "color": "#45c447",
+          "count": 4
+        },
+        {
+          "shape": "square",
+          "color": "#6285d0",
+          "count": 2
+        }
+      ],
+      "contourFigures": [
+        {
+          "shape": "star",
+          "color": "#45c447",
+          "count": 5
+        }
+      ],
+      "mainCount": 6,
+      "contourCount": 5
+    },
+    "sha256": "cfcd52375a713917d707c1f3f72071b1fc46a922ceea62db0cb566d7dd640b18",
+    "contrast": "low"
+  },
+  {
+    "id": "item-12",
+    "image": "item-12.png",
+    "question": "Сколько синих треугольников на картинке?",
+    "options": [
+      1,
+      3,
+      7,
+      5,
+      4,
+      0,
+      8,
+      2,
+      6
+    ],
+    "block": "conflict",
+    "condition": "3-color",
+    "keys": {
+      "literal": 5,
+      "pragmatic": 2,
+      "mainMatch": 0,
+      "contourMatch": 5
+    },
+    "parameters": {
+      "id": "protocol-3-color-2-3-5",
+      "condition": "3-color",
+      "main": 2,
+      "extra": 3,
+      "contours": 5,
+      "conflict": true,
+      "literal": 5,
+      "mainShape": 2,
+      "mainExact": 0,
+      "contoursExact": 5,
+      "question": "shape-color",
+      "replica": 1,
+      "sceneSeed": 2316649458,
+      "targetShape": "square",
+      "targetColor": "#7439a4",
+      "noiseBrightness": 0,
+      "pairId": null,
+      "contrast": "low",
+      "colorContrast": "low",
+      "figureColors": [
+        "#6285d0",
+        "#9a70bd"
+      ],
+      "contourColors": [
+        "#6285d0"
+      ],
+      "mainFigures": [
+        {
+          "shape": "square",
+          "color": "#6285d0",
+          "count": 2
+        },
+        {
+          "shape": "star",
+          "color": "#9a70bd",
+          "count": 3
+        }
+      ],
+      "contourFigures": [
+        {
+          "shape": "triangle",
+          "color": "#6285d0",
+          "count": 5
+        }
+      ],
+      "mainCount": 5,
+      "contourCount": 5
+    },
+    "sha256": "b164d551d3dba77ee93fba67e06ba3b10eaff75b1ce138d9d1a142031fab806d",
+    "contrast": "low"
+  },
+  {
+    "id": "item-13",
+    "image": "item-13.png",
+    "question": "Сколько фиолетовых треугольников на картинке?",
+    "options": [
+      3,
+      6,
+      4,
+      7,
+      2,
+      8,
+      1,
+      5,
+      0
+    ],
+    "block": "conflict",
+    "condition": "4-yellow",
+    "keys": {
+      "literal": 3,
+      "pragmatic": 2,
+      "mainMatch": 0,
+      "contourMatch": 3
+    },
+    "parameters": {
+      "id": "protocol-4-yellow-2-0-3",
+      "condition": "4-yellow",
+      "main": 2,
+      "extra": 0,
+      "contours": 3,
+      "conflict": true,
+      "literal": 3,
+      "mainShape": 2,
+      "mainExact": 0,
+      "contoursExact": 3,
+      "question": "shape-color",
+      "replica": 1,
+      "sceneSeed": 3122883283,
+      "targetShape": "triangle",
+      "targetColor": "#d2ab08",
+      "noiseBrightness": 0,
+      "pairId": null,
+      "contrast": "low",
+      "colorContrast": "low",
+      "figureColors": [
+        "#45c447"
+      ],
+      "contourColors": [
+        "#9a70bd"
+      ],
+      "mainFigures": [
+        {
+          "shape": "triangle",
+          "color": "#45c447",
+          "count": 2
+        }
+      ],
+      "contourFigures": [
+        {
+          "shape": "triangle",
+          "color": "#9a70bd",
+          "count": 3
+        }
+      ],
+      "mainCount": 2,
+      "contourCount": 3
+    },
+    "sha256": "b90b807c0e2f176bec7cda80acc068c69964b1d3f56aa2682adadc461e340af3",
+    "contrast": "low"
+  },
+  {
+    "id": "item-14",
+    "image": "item-14.png",
+    "question": "Сколько фиолетовых треугольников на картинке?",
+    "options": [
+      7,
+      0,
+      2,
+      1,
+      3,
+      5,
+      4,
+      8,
+      6
+    ],
+    "block": "conflict",
+    "condition": "4-yellow",
+    "keys": {
+      "literal": 4,
+      "pragmatic": 3,
+      "mainMatch": 0,
+      "contourMatch": 4
+    },
+    "parameters": {
+      "id": "protocol-4-yellow-3-1-4",
+      "condition": "4-yellow",
+      "main": 3,
+      "extra": 1,
+      "contours": 4,
+      "conflict": true,
+      "literal": 4,
+      "mainShape": 3,
+      "mainExact": 0,
+      "contoursExact": 4,
+      "question": "shape-color",
+      "replica": 1,
+      "sceneSeed": 4039631442,
+      "targetShape": "triangle",
+      "targetColor": "#2459cb",
+      "noiseBrightness": 0,
+      "pairId": null,
+      "contrast": "low",
+      "colorContrast": "low",
+      "figureColors": [
+        "#45c447",
+        "#6285d0"
+      ],
+      "contourColors": [
+        "#9a70bd"
+      ],
+      "mainFigures": [
+        {
+          "shape": "triangle",
+          "color": "#45c447",
+          "count": 3
+        },
+        {
+          "shape": "square",
+          "color": "#6285d0",
+          "count": 1
+        }
+      ],
+      "contourFigures": [
+        {
+          "shape": "triangle",
+          "color": "#9a70bd",
+          "count": 4
+        }
+      ],
+      "mainCount": 4,
+      "contourCount": 4
+    },
+    "sha256": "8fd794416be457507029ec31021c5caf6bbfcb0161862157786f190bf8fd36c5",
+    "contrast": "low"
+  },
+  {
+    "id": "item-15",
+    "image": "item-15.png",
+    "question": "Сколько зелёных треугольников на картинке?",
+    "options": [
+      2,
+      0,
+      4,
+      3,
+      7,
+      6,
+      5,
+      8,
+      1
+    ],
+    "block": "conflict",
+    "condition": "4-yellow",
+    "keys": {
+      "literal": 5,
+      "pragmatic": 4,
+      "mainMatch": 0,
+      "contourMatch": 5
+    },
+    "parameters": {
+      "id": "protocol-4-yellow-4-2-5",
+      "condition": "4-yellow",
+      "main": 4,
+      "extra": 2,
+      "contours": 5,
+      "conflict": true,
+      "literal": 5,
+      "mainShape": 4,
+      "mainExact": 0,
+      "contoursExact": 5,
+      "question": "shape-color",
+      "replica": 1,
+      "sceneSeed": 2740323980,
+      "targetShape": "triangle",
+      "targetColor": "#b51a00",
+      "noiseBrightness": 0,
+      "pairId": null,
+      "contrast": "low",
+      "colorContrast": "low",
+      "figureColors": [
+        "#6285d0",
+        "#9a70bd"
+      ],
+      "contourColors": [
+        "#45c447"
+      ],
+      "mainFigures": [
+        {
+          "shape": "triangle",
+          "color": "#6285d0",
+          "count": 4
+        },
+        {
+          "shape": "square",
+          "color": "#9a70bd",
+          "count": 2
+        }
+      ],
+      "contourFigures": [
+        {
+          "shape": "triangle",
+          "color": "#45c447",
+          "count": 5
+        }
+      ],
+      "mainCount": 6,
+      "contourCount": 5
+    },
+    "sha256": "725d704e3e118ea0c4c616328b60ccbdf5f4bcb959222c2777d2e5ec2b9c678c",
+    "contrast": "low"
+  },
+  {
+    "id": "item-16",
+    "image": "item-16.png",
+    "question": "Сколько фиолетовых звёзд на картинке?",
+    "options": [
+      8,
+      0,
+      1,
+      5,
+      6,
+      7,
+      2,
+      4,
+      3
+    ],
+    "block": "conflict",
+    "condition": "4-yellow",
+    "keys": {
+      "literal": 5,
+      "pragmatic": 2,
+      "mainMatch": 0,
+      "contourMatch": 5
+    },
+    "parameters": {
+      "id": "protocol-4-yellow-2-3-5",
+      "condition": "4-yellow",
+      "main": 2,
+      "extra": 3,
+      "contours": 5,
+      "conflict": true,
+      "literal": 5,
+      "mainShape": 2,
+      "mainExact": 0,
+      "contoursExact": 5,
+      "question": "shape-color",
+      "replica": 1,
+      "sceneSeed": 3466615648,
+      "targetShape": "star",
+      "targetColor": "#d2ab08",
+      "noiseBrightness": 0,
+      "pairId": null,
+      "contrast": "low",
+      "colorContrast": "low",
+      "figureColors": [
+        "#6285d0",
+        "#45c447"
+      ],
+      "contourColors": [
+        "#9a70bd"
+      ],
+      "mainFigures": [
+        {
+          "shape": "star",
+          "color": "#6285d0",
+          "count": 2
+        },
+        {
+          "shape": "circle",
+          "color": "#45c447",
+          "count": 3
+        }
+      ],
+      "contourFigures": [
+        {
+          "shape": "star",
+          "color": "#9a70bd",
+          "count": 5
+        }
+      ],
+      "mainCount": 5,
+      "contourCount": 5
+    },
+    "sha256": "e4d7d3f95d80aa808268a789d56c31c1115e1d728ea9c52303c66d2c2e8eee00",
+    "contrast": "low"
+  }
+]

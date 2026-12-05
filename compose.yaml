@@ -1,0 +1,37 @@
+services:
+  app:
+    build: .
+    restart: unless-stopped
+    environment:
+      PORT: "3088"
+      PUBLIC_ORIGIN: "${PUBLIC_ORIGIN:-http://localhost:3088}"
+      PGHOST: db
+      PGPORT: "5432"
+      PGDATABASE: qcn_study
+      PGUSER: qcn
+      PGPASSWORD: "${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}"
+    ports:
+      - "${APP_BIND:-127.0.0.1}:${APP_PORT:-3088}:3088"
+    depends_on:
+      db:
+        condition: service_healthy
+    logging:
+      driver: "none"
+  db:
+    image: postgres:17-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: qcn_study
+      POSTGRES_USER: qcn
+      POSTGRES_PASSWORD: "${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}"
+    volumes:
+      - study-db:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "qcn", "-d", "qcn_study"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+    logging:
+      driver: "none"
+volumes:
+  study-db:

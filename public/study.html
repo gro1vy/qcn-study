@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Тест на подсчёт фигур</title>
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/study/style.css">
+  <script type="module" src="/study/app.js"></script>
+</head>
+<body>
+<main>
+  <h1 id="study-title">Тест на подсчёт фигур</h1>
+  <section id="intro" class="panel">
+    <h2>Зачем этот тест</h2>
+    <p>Мы изучаем, как люди считают фигуры на картинках с помехами.</p>
+    <h2>Как проходить</h2>
+    <p>В тесте 16 заданий. На каждой картинке выбери число, которое считаешь ответом. Если вопрос покажется странным или ошибочным, ответь так, как его понял. После заданий можно будет отметить это в пояснениях и посмотреть результаты.</p>
+    <h2>Что сохраняется</h2>
+    <ul>
+      <li>Порядок показа, выбранные числа и время ответа на каждое задание.</li>
+      <li>Общая причина выбора ответов, причины по отдельным заданиям (по желанию) и случайный код прохождения.</li>
+    </ul>
+    <p>Приложение НЕ записывает имя, контакты, IP-адрес или сведения об устройстве. Участие добровольное.</p>
+    <label class="study-consent"><input id="consent" type="checkbox"> Я добровольно соглашаюсь участвовать в исследовании.</label>
+    <label class="study-consent"><input id="data-consent" type="checkbox"> Я понимаю, какие ответы сохраняются и как они будут использованы.</label>
+    <button id="start" type="button" disabled>Начать</button>
+  </section>
+  <section id="trial" class="panel preview" hidden>
+    <p id="progress"></p>
+    <img id="image" width="400" height="400" alt="Изображение задания">
+    <h2 id="question"></h2>
+    <div id="options" class="actions" role="group" aria-labelledby="question"></div>
+    <div class="study-nav">
+      <button id="back" class="secondary" type="button" disabled>Назад</button>
+      <button id="next" type="button" disabled>Далее</button>
+    </div>
+  </section>
+  <section id="reflection" class="panel preview" hidden>
+    <h2>Как ты выбирал ответы?</h2>
+    <p>Ответы на задания сохранены. Выбери одну общую причину. Пояснения к отдельным картинкам можно пропустить.</p>
+    <p>На что ты обращал внимание при подсчёте?</p>
+    <div id="general-reasons"></div>
+    <details>
+      <summary>Объяснить ответы на отдельных картинках</summary>
+      <div id="reflection-items"></div>
+    </details>
+    <div class="study-nav">
+      <button id="skip" class="secondary" type="button" disabled>Пропустить разбор картинок</button>
+      <button id="submit" type="button" disabled>Отправить пояснения</button>
+    </div>
+  </section>
+  <section id="results" class="panel" hidden>
+    <p id="demo-notice" hidden><strong>Демонстрация.</strong> Ответы 30 участников смоделированы. Ответы моделей взяты из реальных прогонов.</p>
+    <h2>Что мы проверяли</h2>
+    <p>Мы сравниваем, как люди и мультимодальные модели считают контуры и залитые фигуры на одних и тех же картинках и как на ответы влияют контраст, формулировка и порядок заданий.</p>
+    <p>В некоторых заданиях вопрос намеренно описывал форму или цвет контуров, хотя крупные фигуры выглядели иначе. Это часть эксперимента. Мы проверяем, воспринимают ли люди такое расхождение как ошибку в вопросе и начинают ли считать крупные фигуры.</p>
+    <div id="own-summary" hidden>
+      <h3 id="own-heading">Как ты отвечал</h3>
+      <p>Полосы показывают, в скольких заданиях выбранное число совпало с каждым способом подсчёта.</p>
+      <div id="own-chart"></div>
+    </div>
+    <details id="own-answers" hidden><summary>Ответы и ключи по заданиям</summary><ol id="answer-keys"></ol></details>
+    <h3>Как отвечали участники и модели</h3>
+    <p id="own-included" hidden>Твоё прохождение входит в общую статистику.</p>
+    <label class="comparison-select" for="hypothesis">Что проверяем
+      <select id="hypothesis" aria-controls="distributions"></select>
+    </label>
+    <div id="distributions" aria-live="polite"></div>
+  </section>
+  <p id="status" role="status"></p>
+</main>
+</body>
+</html>

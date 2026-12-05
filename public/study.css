@@ -1,0 +1,71 @@
+:root {
+  color-scheme: dark;
+  --line: #394455;
+  background: #10141c;
+  color: #eef2f8;
+}
+body { background: #10141c; color: #eef2f8 }
+main { max-width: 760px }
+#study-title { margin: 0 0 1.25rem }
+a { color: #9fe2db }
+.panel { background: #1a202b; border-color: var(--line) }
+#trial {
+  width: min(100%, 400px);
+  margin-inline: auto;
+  padding: 0;
+  background: transparent;
+  border: 0;
+}
+#trial img { width: 100%; margin: .55rem auto }
+#trial h2 { margin: .6rem 0; min-height: 3lh }
+#options { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .45rem }
+#options button { width: 100%; min-width: 0; min-height: 2.5rem }
+.study-nav { display: flex; justify-content: space-between; gap: .6rem; margin-top: 1rem }
+button, button.secondary, select { background: #263345; color: #eef2f8; border-color: #53657d }
+button[aria-pressed="true"], #next:not(:disabled), #submit { background: #98e3d6; color: #10251f }
+button:disabled { opacity: .48 }
+#reflection { margin-inline: auto }
+#reflection summary { cursor: pointer; margin: .75rem 0 }
+#reflection-items { display: grid; gap: 1rem }
+.reflection-item { border-top: 1px solid var(--line); padding-top: .75rem }
+.reason-buttons { display: flex; flex-wrap: wrap; gap: .45rem }
+.reason-buttons button { text-align: left; white-space: normal }
+.study-consent { display: flex; align-items: flex-start; gap: .55rem; margin-block: .7rem }
+#distributions { display: grid; gap: .5rem; margin-block: 1rem }
+#distributions :is(h4, h5, h6, p) { margin: 0 }
+.comparison-select { width: fit-content; max-width: 100% }
+.comparison-select select { width: min(100%, 22rem) }
+.comparison-mode { display: grid; gap: .65rem; padding-block-start: 1rem; margin-block-start: .65rem; border-top: 1px solid var(--line) }
+.comparison-note, .comparison-sample { color: #b7c8da; font-size: .88rem }
+.comparison-group { display: grid; gap: .6rem }
+.comparison-group + .comparison-group { margin-block-start: .5rem }
+.comparison-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: 1rem }
+.comparison-condition { display: grid; align-content: start; gap: .65rem; min-width: 0 }
+.comparison-condition :is(h5, h6), .comparison-group > h5 { font-size: .95rem }
+.comparison-row-heading { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .15rem .5rem }
+.comparison-sample { grid-column: 1 / -1 }
+.comparison-questions summary { cursor: pointer; color: #b7c8da; font-size: .88rem }
+.comparison-questions ul { margin-block: .35rem 0; padding-inline-start: 1.2rem }
+.comparison-questions li { margin-block: .25rem }
+.comparison-questions img { display: block; width: min(100%, 400px); height: auto; margin-block: .35rem; border-radius: .4rem }
+.comparison-questions li small { display: block }
+.comparison-number, .comparison-counts { font-variant-numeric: tabular-nums }
+.comparison-distribution { display: grid; gap: .2rem }
+.answer-stack { display: flex; height: .6rem; overflow: hidden; border-radius: .2rem }
+.answer-stack span { flex-basis: 0 }
+.comparison-legend, .comparison-counts { display: flex; flex-wrap: wrap; gap: .15rem .6rem; padding: 0; margin: 0; list-style: none; font-size: .88rem }
+.comparison-legend li, .comparison-counts li { display: inline-flex; align-items: center; gap: .3rem }
+.answer-swatch { display: inline-block; flex: none; width: .65rem; height: .65rem; border-radius: .15rem }
+.answer-type-0 { background: #98e3d6 }
+.answer-type-1 { background: #a9bdff }
+.answer-type-2 { background: #edbe83 }
+.answer-type-3 { background: #9c9fb0 }
+.comparison-sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap }
+#answer-keys li { margin-block: .5rem }
+#intro h2 { font-size: 1.15rem; margin: 1.2rem 0 .4rem }
+#intro h2:first-child { margin-top: 0 }
+#intro p { margin: 0 0 .8rem }
+#own-chart { display: grid; gap: .55rem; margin-block: .75rem 1rem }
+.chart-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .15rem .6rem }
+.chart-row progress { grid-column: 1 / -1; width: 100%; height: .9rem; accent-color: #98e3d6 }
+.answer-breakdown { display: flex; flex-wrap: wrap; gap: .3rem .6rem; color: #b7c8da }
