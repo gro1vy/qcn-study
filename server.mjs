@@ -4,6 +4,7 @@ import { initializeDatabase, demoStudyImage, demoStudyResults, handleStudyReques
 
 const port = Number(process.env.PORT ?? 3088);
 const origin = new URL(process.env.PUBLIC_ORIGIN ?? `http://localhost:${port}`).origin;
+const demoEnabled = process.env.ENABLE_STUDY_DEMO === '1';
 const allowedOrigins = new Set([origin]);
 if (process.env.LOCAL_ORIGIN) allowedOrigins.add(new URL(process.env.LOCAL_ORIGIN).origin);
 const publicFiles = new Map([
@@ -34,24 +35,28 @@ function send(res, status, value, type = 'application/json; charset=utf-8') {
 await initializeDatabase();
 createServer(async (req, res) => {
   const fail = (status, error) => send(res, status, {error});
-  const route = req.url.split('?')[0];
+  const [route, query] = req.url.split('?', 2);
   if (req.method === 'GET') {
     if (route === '/' || route === '/study') {
       res.writeHead(308, {Location: '/study/'});
+      return res.end();
+    }
+    if (!demoEnabled && route === '/study/results/' && new URLSearchParams(query).get('demo') === '1') {
+      res.writeHead(302, {Location: '/study/results/', 'Cache-Control': 'no-store'});
       return res.end();
     }
     if (assets.has(route)) {
       const [body, type] = assets.get(route);
       return send(res, 200, body, type);
     }
-    if (route === '/study/demo-results') {
+    if (demoEnabled && route === '/study/demo-results') {
       try {
         return await demoStudyResults(res, send);
       } catch {
         return fail(500, 'Демонстрационные результаты недоступны.');
       }
     }
-    const demoImage = /^\/study\/demo-images\/([^/]+)\.png$/.exec(route);
+    const demoImage = demoEnabled && /^\/study\/demo-images\/([^/]+)\.png$/.exec(route);
     if (demoImage) {
       try {
         const image = await demoStudyImage(demoImage[1]);

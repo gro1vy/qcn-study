@@ -6,6 +6,7 @@ services:
       PORT: "3088"
       PUBLIC_ORIGIN: "${PUBLIC_ORIGIN:-http://localhost:3088}"
       LOCAL_ORIGIN: "${LOCAL_ORIGIN:-}"
+      ENABLE_STUDY_DEMO: "${ENABLE_STUDY_DEMO:-0}"
       PGHOST: db
       PGPORT: "5432"
       PGDATABASE: qcn_study
