@@ -9,6 +9,7 @@ const choices = new Set(['all', 'main', 'contours', 'wording', 'visibility', 'es
 const [manifest, research, modelAnswers] = await Promise.all(['tasks.json', 'research.json', 'model-answers.json']
   .map(async name => JSON.parse(await readFile(new URL(name, output), 'utf8'))));
 const models = modelStatistics(modelAnswers, manifest, research);
+const cohorts = Object.keys(orders);
 const taskById = new Map(manifest.tasks.map(task => [task.id, task]));
 const keyById = new Map(research.map(task => [task.id, task.keys]));
 
@@ -54,6 +55,14 @@ export async function initializeDatabase() {
   `);
 }
 
+export function nextGroupIndex(lastGroup, completed) {
+  const step = 3;
+  const limit = (Math.floor(Math.min(...completed) / step) + 1) * step;
+  let next = (lastGroup + 1) % completed.length;
+  while (completed[next] >= limit) next = (next + 1) % completed.length;
+  return next;
+}
+
 async function assign(code, study) {
   const client = await pool.connect();
   try {
@@ -61,8 +70,13 @@ async function assign(code, study) {
     const {rows: [state]} = await client.query('SELECT last_group FROM allocation WHERE id = 1 FOR UPDATE');
     let {rows: [attempt]} = await client.query('SELECT * FROM attempts WHERE code = $1', [code]);
     if (!attempt) {
-      const next = (state.last_group + 1) % 4;
-      const cohort = Object.keys(orders)[next];
+      const {rows} = await client.query(`
+        SELECT cohort, COUNT(*)::integer AS completed
+        FROM attempts WHERE study = $1 AND answers IS NOT NULL AND suspicious IS NOT TRUE
+        GROUP BY cohort`, [study]);
+      const countByCohort = new Map(rows.map(({cohort, completed}) => [cohort, completed]));
+      const next = nextGroupIndex(state.last_group, cohorts.map(cohort => countByCohort.get(cohort) ?? 0));
+      const cohort = cohorts[next];
       await client.query('UPDATE allocation SET last_group = $1 WHERE id = 1', [next]);
       await client.query('INSERT INTO attempts (code, study, cohort) VALUES ($1, $2, $3)', [code, study, cohort]);
       attempt = {study, cohort};
@@ -79,7 +93,7 @@ async function assign(code, study) {
 
 export async function demoStudyResults(res, send) {
   const rows = Array.from({length: 30}, (_, index) => {
-    const cohort = Object.keys(orders)[index % 4];
+    const cohort = cohorts[index % cohorts.length];
     const answers = research.map((task, position) => {
       const sample = (index * 17 + position * 13 + index * position) % 31;
       const threshold = task.block === 'high' ? 22 : cohort === 'A' || cohort === 'B' ? 17 : 13;
